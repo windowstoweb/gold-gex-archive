@@ -1,11 +1,12 @@
 {
-  "latest": "2026-12-14",
-  "latest_main_generated_at": "2026-12-12T06:47:08.271Z",
+  "latest": "2026-12-15",
+  "latest_main_generated_at": "2026-12-15T11:13:28.618Z",
   "latest_oi_report_type": "P",
-  "latest_odte_generated_at": "2026-12-12T06:47:09.562Z",
-  "latest_odte_pub_utc": "2026-12-12T06:47:09.562Z",
+  "latest_odte_generated_at": "2026-12-15T11:13:29.947Z",
+  "latest_odte_pub_utc": "2026-12-15T11:13:29.947Z",
   "dates": [
     "2026-12-11",
-    "2026-12-14"
+    "2026-12-14",
+    "2026-12-15"
   ]
 }
