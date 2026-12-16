@@ -1,0 +1,1084 @@
+{
+  "schema": "odte_levels/1",
+  "wording": "0DTE levels, fixed before the US session from CME open interest",
+  "generated_at": "2026-12-16T13:04:23.216Z",
+  "publication_time_utc": "2026-12-16T13:04:23.216Z",
+  "mode": "live",
+  "for_trade_date": "2026-12-16",
+  "oi_trade_date": "2026-12-15",
+  "main_levels_trade_date": "2026-12-15",
+  "wall_method": "max_oi_in_3sigma_1d_fence",
+  "thin_rule": {
+    "fence_oi_below": 2000,
+    "total_oi_below": 3000,
+    "side_dropped_below": 150,
+    "iv": 0.27712101581337634,
+    "fence": "S \u00b1 3 \u00d7 S \u00d7 iv_used \u00d7 \u221a(1/365)"
+  },
+  "status": "ok",
+  "reason": null,
+  "series": [
+    {
+      "contract": "G3WZ26",
+      "product_id": 10149,
+      "group": "WD1",
+      "label": "Week 3-DEC",
+      "last_trade_date": "2026-12-16",
+      "expiry_time": {
+        "local": "1:30 p.m. ET",
+        "utc": "2026-12-16T18:30:00.000Z",
+        "source": "CME ContractSpecs termination of trading"
+      },
+      "underlying_contract": "GCG27",
+      "call_oi": 2615,
+      "put_oi": 2694,
+      "oi_update_time": "2026-12-16T13:01:21.000Z"
+    }
+  ],
+  "iv_used": 0.277121,
+  "iv_source": "cme_d_series_atm_straddle",
+  "iv_as_of": "2026-12-15",
+  "iv_fallback": false,
+  "iv_atm_strike": 3740,
+  "iv_straddle": 43.3,
+  "iv_method": "Black-76 ATM straddle, r = 0, T = 1/365 (0DTE engine clock)",
+  "oi_report_type": "P",
+  "oi_update_time": "2026-12-16T13:01:21.000Z",
+  "oi_source": "CME Volume & Open Interest (Details), gold option series expiring on for_trade_date",
+  "underlying_contract": "GCG27",
+  "underlying_settle": 3738.1,
+  "underlying_source": "CME atm/expirations/437 underlyingFutureContract",
+  "basis_spread": 17.2,
+  "basis_note": "same value as gamma_levels.json",
+  "globex_open_utc": "2026-12-15T23:00:00.000Z",
+  "fence": {
+    "low": 3575.43,
+    "high": 3900.77,
+    "sigma": 54.22
+  },
+  "fence_oi": 3634,
+  "total_oi": 5309,
+  "call_oi": 2615,
+  "put_oi": 2694,
+  "share_of_main_oi_pct": 2.88,
+  "call_wall": {
+    "strike": 3800,
+    "oi": 304,
+    "dropped": false,
+    "traded_before_publication": false
+  },
+  "put_wall": {
+    "strike": 3675,
+    "oi": 244,
+    "dropped": false,
+    "traded_before_publication": true
+  },
+  "high_oi_strike": {
+    "strike": 3800,
+    "oi": 326,
+    "traded_before_publication": false
+  },
+  "zero_gamma_flip": 3725.02,
+  "zero_gamma_flip_method": "continuous_nearest",
+  "zero_gamma_flip_roots": [
+    3725.02
+  ],
+  "zero_gamma_flip_traded_before_publication": true,
+  "expected_range": {
+    "low": 3694.8,
+    "high": 3781.4,
+    "straddle": 43.3,
+    "atm_strike": 3740,
+    "call_settle": 20.7,
+    "put_settle": 22.6,
+    "traded_low_before_publication": true,
+    "traded_high_before_publication": false
+  },
+  "expected_range_note": null,
+  "traded_check": {
+    "covered": true,
+    "from": "2026-12-15T23:00:00.000Z",
+    "to": "2026-12-16T13:00:00.000Z",
+    "high": 3727.2,
+    "low": 3666.9,
+    "source": "gamma/data/futures_candles_15m.json"
+  },
+  "strikes": [
+    {
+      "strike": 3000,
+      "callOI": 0,
+      "putOI": 8,
+      "callGex": 0,
+      "putGex": 0,
+      "netGex": 0
+    },
+    {
+      "strike": 3100,
+      "callOI": 0,
+      "putOI": 88,
+      "callGex": 0,
+      "putGex": 0,
+      "netGex": 0
+    },
+    {
+      "strike": 3200,
+      "callOI": 0,
+      "putOI": 4,
+      "callGex": 0,
+      "putGex": 0,
+      "netGex": 0
+    },
+    {
+      "strike": 3225,
+      "callOI": 0,
+      "putOI": 26,
+      "callGex": 0,
+      "putGex": 0,
+      "netGex": 0
+    },
+    {
+      "strike": 3275,
+      "callOI": 0,
+      "putOI": 73,
+      "callGex": 0,
+      "putGex": 0,
+      "netGex": 0
+    },
+    {
+      "strike": 3300,
+      "callOI": 0,
+      "putOI": 109,
+      "callGex": 0,
+      "putGex": 0,
+      "netGex": 0
+    },
+    {
+      "strike": 3325,
+      "callOI": 0,
+      "putOI": 19,
+      "callGex": 0,
+      "putGex": 0,
+      "netGex": 0
+    },
+    {
+      "strike": 3350,
+      "callOI": 0,
+      "putOI": 18,
+      "callGex": 0,
+      "putGex": 0,
+      "netGex": 0
+    },
+    {
+      "strike": 3375,
+      "callOI": 2,
+      "putOI": 117,
+      "callGex": 0,
+      "putGex": 0,
+      "netGex": 0
+    },
+    {
+      "strike": 3385,
+      "callOI": 0,
+      "putOI": 3,
+      "callGex": 0,
+      "putGex": 0,
+      "netGex": 0
+    },
+    {
+      "strike": 3400,
+      "callOI": 5,
+      "putOI": 20,
+      "callGex": 0,
+      "putGex": 0,
+      "netGex": 0
+    },
+    {
+      "strike": 3420,
+      "callOI": 0,
+      "putOI": 1,
+      "callGex": 0,
+      "putGex": 0,
+      "netGex": 0
+    },
+    {
+      "strike": 3425,
+      "callOI": 14,
+      "putOI": 12,
+      "callGex": 0,
+      "putGex": 0,
+      "netGex": 0
+    },
+    {
+      "strike": 3435,
+      "callOI": 0,
+      "putOI": 1,
+      "callGex": 0,
+      "putGex": 0,
+      "netGex": 0
+    },
+    {
+      "strike": 3450,
+      "callOI": 0,
+      "putOI": 29,
+      "callGex": 0,
+      "putGex": -0.01,
+      "netGex": -0.01
+    },
+    {
+      "strike": 3465,
+      "callOI": 0,
+      "putOI": 12,
+      "callGex": 0,
+      "putGex": -0.01,
+      "netGex": -0.01
+    },
+    {
+      "strike": 3475,
+      "callOI": 12,
+      "putOI": 78,
+      "callGex": 0.04,
+      "putGex": -0.25,
+      "netGex": -0.21
+    },
+    {
+      "strike": 3480,
+      "callOI": 1,
+      "putOI": 0,
+      "callGex": 0.01,
+      "putGex": 0,
+      "netGex": 0.01
+    },
+    {
+      "strike": 3490,
+      "callOI": 0,
+      "putOI": 1,
+      "callGex": 0,
+      "putGex": -0.01,
+      "netGex": -0.01
+    },
+    {
+      "strike": 3500,
+      "callOI": 1,
+      "putOI": 72,
+      "callGex": 0.03,
+      "putGex": -2.42,
+      "netGex": -2.39
+    },
+    {
+      "strike": 3510,
+      "callOI": 0,
+      "putOI": 2,
+      "callGex": 0,
+      "putGex": -0.16,
+      "netGex": -0.16
+    },
+    {
+      "strike": 3515,
+      "callOI": 0,
+      "putOI": 1,
+      "callGex": 0,
+      "putGex": -0.12,
+      "netGex": -0.12
+    },
+    {
+      "strike": 3520,
+      "callOI": 1,
+      "putOI": 1,
+      "callGex": 0.19,
+      "putGex": -0.19,
+      "netGex": 0
+    },
+    {
+      "strike": 3525,
+      "callOI": 1,
+      "putOI": 140,
+      "callGex": 0.28,
+      "putGex": -38.87,
+      "netGex": -38.59
+    },
+    {
+      "strike": 3530,
+      "callOI": 0,
+      "putOI": 11,
+      "callGex": 0,
+      "putGex": -4.52,
+      "netGex": -4.52
+    },
+    {
+      "strike": 3535,
+      "callOI": 0,
+      "putOI": 22,
+      "callGex": 0,
+      "putGex": -13.23,
+      "netGex": -13.23
+    },
+    {
+      "strike": 3540,
+      "callOI": 0,
+      "putOI": 3,
+      "callGex": 0,
+      "putGex": -2.61,
+      "netGex": -2.61
+    },
+    {
+      "strike": 3545,
+      "callOI": 1,
+      "putOI": 4,
+      "callGex": 1.25,
+      "putGex": -5,
+      "netGex": -3.75
+    },
+    {
+      "strike": 3550,
+      "callOI": 1,
+      "putOI": 121,
+      "callGex": 1.78,
+      "putGex": -215.02,
+      "netGex": -213.24
+    },
+    {
+      "strike": 3560,
+      "callOI": 0,
+      "putOI": 2,
+      "callGex": 0,
+      "putGex": -6.97,
+      "netGex": -6.97
+    },
+    {
+      "strike": 3565,
+      "callOI": 0,
+      "putOI": 1,
+      "callGex": 0,
+      "putGex": -4.8,
+      "netGex": -4.8
+    },
+    {
+      "strike": 3570,
+      "callOI": 0,
+      "putOI": 4,
+      "callGex": 0,
+      "putGex": -26.25,
+      "netGex": -26.25
+    },
+    {
+      "strike": 3575,
+      "callOI": 8,
+      "putOI": 75,
+      "callGex": 71.01,
+      "putGex": -665.77,
+      "netGex": -594.75
+    },
+    {
+      "strike": 3580,
+      "callOI": 0,
+      "putOI": 6,
+      "callGex": 0,
+      "putGex": -71.35,
+      "netGex": -71.35
+    },
+    {
+      "strike": 3585,
+      "callOI": 1,
+      "putOI": 1,
+      "callGex": 15.78,
+      "putGex": -15.78,
+      "netGex": 0
+    },
+    {
+      "strike": 3590,
+      "callOI": 0,
+      "putOI": 4,
+      "callGex": 0,
+      "putGex": -82.93,
+      "netGex": -82.93
+    },
+    {
+      "strike": 3600,
+      "callOI": 16,
+      "putOI": 117,
+      "callGex": 556.53,
+      "putGex": -4069.63,
+      "netGex": -3513.1
+    },
+    {
+      "strike": 3605,
+      "callOI": 2,
+      "putOI": 6,
+      "callGex": 88.83,
+      "putGex": -266.49,
+      "netGex": -177.66
+    },
+    {
+      "strike": 3610,
+      "callOI": 0,
+      "putOI": 65,
+      "callGex": 0,
+      "putGex": -3651.59,
+      "netGex": -3651.59
+    },
+    {
+      "strike": 3615,
+      "callOI": 0,
+      "putOI": 26,
+      "callGex": 0,
+      "putGex": -1830.15,
+      "netGex": -1830.15
+    },
+    {
+      "strike": 3620,
+      "callOI": 0,
+      "putOI": 56,
+      "callGex": 0,
+      "putGex": -4892.86,
+      "netGex": -4892.86
+    },
+    {
+      "strike": 3625,
+      "callOI": 27,
+      "putOI": 147,
+      "callGex": 2900.92,
+      "putGex": -15793.91,
+      "netGex": -12892.99
+    },
+    {
+      "strike": 3630,
+      "callOI": 0,
+      "putOI": 25,
+      "callGex": 0,
+      "putGex": -3272.37,
+      "netGex": -3272.37
+    },
+    {
+      "strike": 3635,
+      "callOI": 0,
+      "putOI": 33,
+      "callGex": 0,
+      "putGex": -5213.8,
+      "netGex": -5213.8
+    },
+    {
+      "strike": 3640,
+      "callOI": 0,
+      "putOI": 13,
+      "callGex": 0,
+      "putGex": -2456.33,
+      "netGex": -2456.33
+    },
+    {
+      "strike": 3645,
+      "callOI": 0,
+      "putOI": 10,
+      "callGex": 0,
+      "putGex": -2238.97,
+      "netGex": -2238.97
+    },
+    {
+      "strike": 3650,
+      "callOI": 18,
+      "putOI": 87,
+      "callGex": 4731.97,
+      "putGex": -22871.2,
+      "netGex": -18139.23
+    },
+    {
+      "strike": 3655,
+      "callOI": 1,
+      "putOI": 40,
+      "callGex": 305.86,
+      "putGex": -12234.48,
+      "netGex": -11928.61
+    },
+    {
+      "strike": 3660,
+      "callOI": 1,
+      "putOI": 8,
+      "callGex": 352.64,
+      "putGex": -2821.12,
+      "netGex": -2468.48
+    },
+    {
+      "strike": 3665,
+      "callOI": 1,
+      "putOI": 26,
+      "callGex": 402.91,
+      "putGex": -10475.53,
+      "netGex": -10072.63
+    },
+    {
+      "strike": 3670,
+      "callOI": 1,
+      "putOI": 81,
+      "callGex": 456.2,
+      "putGex": -36952.29,
+      "netGex": -36496.09
+    },
+    {
+      "strike": 3675,
+      "callOI": 13,
+      "putOI": 244,
+      "callGex": 6655.05,
+      "putGex": -124910.13,
+      "netGex": -118255.08
+    },
+    {
+      "strike": 3680,
+      "callOI": 1,
+      "putOI": 13,
+      "callGex": 569.34,
+      "putGex": -7401.44,
+      "netGex": -6832.1
+    },
+    {
+      "strike": 3685,
+      "callOI": 2,
+      "putOI": 15,
+      "callGex": 1255.16,
+      "putGex": -9413.67,
+      "netGex": -8158.51
+    },
+    {
+      "strike": 3690,
+      "callOI": 4,
+      "putOI": 18,
+      "callGex": 2742.63,
+      "putGex": -12341.83,
+      "netGex": -9599.2
+    },
+    {
+      "strike": 3695,
+      "callOI": 5,
+      "putOI": 17,
+      "callGex": 3712.59,
+      "putGex": -12622.82,
+      "netGex": -8910.22
+    },
+    {
+      "strike": 3700,
+      "callOI": 18,
+      "putOI": 203,
+      "callGex": 14346.84,
+      "putGex": -161800.44,
+      "netGex": -147453.6
+    },
+    {
+      "strike": 3705,
+      "callOI": 1,
+      "putOI": 17,
+      "callGex": 848.11,
+      "putGex": -14417.85,
+      "netGex": -13569.74
+    },
+    {
+      "strike": 3710,
+      "callOI": 5,
+      "putOI": 17,
+      "callGex": 4472.97,
+      "putGex": -15208.11,
+      "netGex": -10735.14
+    },
+    {
+      "strike": 3715,
+      "callOI": 24,
+      "putOI": 26,
+      "callGex": 22450.94,
+      "putGex": -24321.86,
+      "netGex": -1870.91
+    },
+    {
+      "strike": 3720,
+      "callOI": 34,
+      "putOI": 24,
+      "callGex": 32971.34,
+      "putGex": -23273.89,
+      "netGex": 9697.45
+    },
+    {
+      "strike": 3725,
+      "callOI": 61,
+      "putOI": 67,
+      "callGex": 60795.92,
+      "putGex": -66775.85,
+      "netGex": -5979.93
+    },
+    {
+      "strike": 3730,
+      "callOI": 13,
+      "putOI": 16,
+      "callGex": 13202.08,
+      "putGex": -16248.72,
+      "netGex": -3046.63
+    },
+    {
+      "strike": 3735,
+      "callOI": 25,
+      "putOI": 22,
+      "callGex": 25649.33,
+      "putGex": -22571.41,
+      "netGex": 3077.92
+    },
+    {
+      "strike": 3740,
+      "callOI": 38,
+      "putOI": 14,
+      "callGex": 39052.96,
+      "putGex": -14387.93,
+      "netGex": 24665.03
+    },
+    {
+      "strike": 3745,
+      "callOI": 24,
+      "putOI": 4,
+      "callGex": 24497.87,
+      "putGex": -4082.98,
+      "netGex": 20414.89
+    },
+    {
+      "strike": 3750,
+      "callOI": 109,
+      "putOI": 38,
+      "callGex": 109576.43,
+      "putGex": -38200.96,
+      "netGex": 71375.47
+    },
+    {
+      "strike": 3755,
+      "callOI": 31,
+      "putOI": 7,
+      "callGex": 30434.61,
+      "putGex": -6872.33,
+      "netGex": 23562.28
+    },
+    {
+      "strike": 3760,
+      "callOI": 46,
+      "putOI": 20,
+      "callGex": 43735.64,
+      "putGex": -19015.5,
+      "netGex": 24720.14
+    },
+    {
+      "strike": 3765,
+      "callOI": 26,
+      "putOI": 0,
+      "callGex": 23740.7,
+      "putGex": 0,
+      "netGex": 23740.7
+    },
+    {
+      "strike": 3770,
+      "callOI": 81,
+      "putOI": 0,
+      "callGex": 70442.22,
+      "putGex": 0,
+      "netGex": 70442.22
+    },
+    {
+      "strike": 3775,
+      "callOI": 157,
+      "putOI": 33,
+      "callGex": 128965.99,
+      "putGex": -27107.5,
+      "netGex": 101858.49
+    },
+    {
+      "strike": 3780,
+      "callOI": 54,
+      "putOI": 8,
+      "callGex": 41553.81,
+      "putGex": -6156.12,
+      "netGex": 35397.69
+    },
+    {
+      "strike": 3785,
+      "callOI": 13,
+      "putOI": 3,
+      "callGex": 9294.59,
+      "putGex": -2144.91,
+      "netGex": 7149.69
+    },
+    {
+      "strike": 3790,
+      "callOI": 22,
+      "putOI": 0,
+      "callGex": 14495.13,
+      "putGex": 0,
+      "netGex": 14495.13
+    },
+    {
+      "strike": 3795,
+      "callOI": 19,
+      "putOI": 0,
+      "callGex": 11442.53,
+      "putGex": 0,
+      "netGex": 11442.53
+    },
+    {
+      "strike": 3800,
+      "callOI": 304,
+      "putOI": 22,
+      "callGex": 165989.95,
+      "putGex": -12012.43,
+      "netGex": 153977.52
+    },
+    {
+      "strike": 3805,
+      "callOI": 16,
+      "putOI": 0,
+      "callGex": 7856.92,
+      "putGex": 0,
+      "netGex": 7856.92
+    },
+    {
+      "strike": 3810,
+      "callOI": 16,
+      "putOI": 5,
+      "callGex": 7009.31,
+      "putGex": -2190.41,
+      "netGex": 4818.9
+    },
+    {
+      "strike": 3815,
+      "callOI": 16,
+      "putOI": 1,
+      "callGex": 6203.13,
+      "putGex": -387.7,
+      "netGex": 5815.44
+    },
+    {
+      "strike": 3820,
+      "callOI": 23,
+      "putOI": 0,
+      "callGex": 7828.53,
+      "putGex": 0,
+      "netGex": 7828.53
+    },
+    {
+      "strike": 3825,
+      "callOI": 161,
+      "putOI": 4,
+      "callGex": 47728.76,
+      "putGex": -1185.81,
+      "netGex": 46542.95
+    },
+    {
+      "strike": 3830,
+      "callOI": 49,
+      "putOI": 0,
+      "callGex": 12551.79,
+      "putGex": 0,
+      "netGex": 12551.79
+    },
+    {
+      "strike": 3835,
+      "callOI": 21,
+      "putOI": 0,
+      "callGex": 4611.59,
+      "putGex": 0,
+      "netGex": 4611.59
+    },
+    {
+      "strike": 3840,
+      "callOI": 14,
+      "putOI": 1,
+      "callGex": 2614.95,
+      "putGex": -186.78,
+      "netGex": 2428.17
+    },
+    {
+      "strike": 3845,
+      "callOI": 9,
+      "putOI": 1,
+      "callGex": 1418.65,
+      "putGex": -157.63,
+      "netGex": 1261.02
+    },
+    {
+      "strike": 3850,
+      "callOI": 151,
+      "putOI": 1,
+      "callGex": 19930.3,
+      "putGex": -131.99,
+      "netGex": 19798.31
+    },
+    {
+      "strike": 3855,
+      "callOI": 3,
+      "putOI": 0,
+      "callGex": 328.99,
+      "putGex": 0,
+      "netGex": 328.99
+    },
+    {
+      "strike": 3860,
+      "callOI": 1,
+      "putOI": 0,
+      "callGex": 90.41,
+      "putGex": 0,
+      "netGex": 90.41
+    },
+    {
+      "strike": 3865,
+      "callOI": 0,
+      "putOI": 1,
+      "callGex": 0,
+      "putGex": -73.97,
+      "netGex": -73.97
+    },
+    {
+      "strike": 3870,
+      "callOI": 6,
+      "putOI": 0,
+      "callGex": 360.29,
+      "putGex": 0,
+      "netGex": 360.29
+    },
+    {
+      "strike": 3875,
+      "callOI": 84,
+      "putOI": 1,
+      "callGex": 4063.67,
+      "putGex": -48.38,
+      "netGex": 4015.29
+    },
+    {
+      "strike": 3880,
+      "callOI": 14,
+      "putOI": 0,
+      "callGex": 541.5,
+      "putGex": 0,
+      "netGex": 541.5
+    },
+    {
+      "strike": 3885,
+      "callOI": 2,
+      "putOI": 0,
+      "callGex": 61.38,
+      "putGex": 0,
+      "netGex": 61.38
+    },
+    {
+      "strike": 3890,
+      "callOI": 13,
+      "putOI": 0,
+      "callGex": 314.18,
+      "putGex": 0,
+      "netGex": 314.18
+    },
+    {
+      "strike": 3895,
+      "callOI": 10,
+      "putOI": 0,
+      "callGex": 188.89,
+      "putGex": 0,
+      "netGex": 188.89
+    },
+    {
+      "strike": 3900,
+      "callOI": 212,
+      "putOI": 1,
+      "callGex": 3106.26,
+      "putGex": -14.65,
+      "netGex": 3091.61
+    },
+    {
+      "strike": 3910,
+      "callOI": 15,
+      "putOI": 1,
+      "callGex": 129.32,
+      "putGex": -8.62,
+      "netGex": 120.7
+    },
+    {
+      "strike": 3915,
+      "callOI": 3,
+      "putOI": 0,
+      "callGex": 19.62,
+      "putGex": 0,
+      "netGex": 19.62
+    },
+    {
+      "strike": 3920,
+      "callOI": 1,
+      "putOI": 0,
+      "callGex": 4.92,
+      "putGex": 0,
+      "netGex": 4.92
+    },
+    {
+      "strike": 3925,
+      "callOI": 80,
+      "putOI": 0,
+      "callGex": 294.46,
+      "putGex": 0,
+      "netGex": 294.46
+    },
+    {
+      "strike": 3930,
+      "callOI": 1,
+      "putOI": 0,
+      "callGex": 2.73,
+      "putGex": 0,
+      "netGex": 2.73
+    },
+    {
+      "strike": 3935,
+      "callOI": 10,
+      "putOI": 0,
+      "callGex": 20.12,
+      "putGex": 0,
+      "netGex": 20.12
+    },
+    {
+      "strike": 3950,
+      "callOI": 30,
+      "putOI": 0,
+      "callGex": 23.09,
+      "putGex": 0,
+      "netGex": 23.09
+    },
+    {
+      "strike": 3975,
+      "callOI": 11,
+      "putOI": 0,
+      "callGex": 1.48,
+      "putGex": 0,
+      "netGex": 1.48
+    },
+    {
+      "strike": 3985,
+      "callOI": 2,
+      "putOI": 0,
+      "callGex": 0.13,
+      "putGex": 0,
+      "netGex": 0.13
+    },
+    {
+      "strike": 3990,
+      "callOI": 10,
+      "putOI": 0,
+      "callGex": 0.43,
+      "putGex": 0,
+      "netGex": 0.43
+    },
+    {
+      "strike": 4000,
+      "callOI": 175,
+      "putOI": 0,
+      "callGex": 3.44,
+      "putGex": 0,
+      "netGex": 3.44
+    },
+    {
+      "strike": 4010,
+      "callOI": 1,
+      "putOI": 0,
+      "callGex": 0.01,
+      "putGex": 0,
+      "netGex": 0.01
+    },
+    {
+      "strike": 4025,
+      "callOI": 30,
+      "putOI": 0,
+      "callGex": 0.07,
+      "putGex": 0,
+      "netGex": 0.07
+    },
+    {
+      "strike": 4030,
+      "callOI": 5,
+      "putOI": 0,
+      "callGex": 0.01,
+      "putGex": 0,
+      "netGex": 0.01
+    },
+    {
+      "strike": 4050,
+      "callOI": 18,
+      "putOI": 0,
+      "callGex": 0,
+      "putGex": 0,
+      "netGex": 0
+    },
+    {
+      "strike": 4060,
+      "callOI": 1,
+      "putOI": 0,
+      "callGex": 0,
+      "putGex": 0,
+      "netGex": 0
+    },
+    {
+      "strike": 4075,
+      "callOI": 19,
+      "putOI": 0,
+      "callGex": 0,
+      "putGex": 0,
+      "netGex": 0
+    },
+    {
+      "strike": 4100,
+      "callOI": 14,
+      "putOI": 0,
+      "callGex": 0,
+      "putGex": 0,
+      "netGex": 0
+    },
+    {
+      "strike": 4125,
+      "callOI": 27,
+      "putOI": 0,
+      "callGex": 0,
+      "putGex": 0,
+      "netGex": 0
+    },
+    {
+      "strike": 4150,
+      "callOI": 1,
+      "putOI": 0,
+      "callGex": 0,
+      "putGex": 0,
+      "netGex": 0
+    },
+    {
+      "strike": 4175,
+      "callOI": 2,
+      "putOI": 0,
+      "callGex": 0,
+      "putGex": 0,
+      "netGex": 0
+    },
+    {
+      "strike": 4200,
+      "callOI": 3,
+      "putOI": 0,
+      "callGex": 0,
+      "putGex": 0,
+      "netGex": 0
+    },
+    {
+      "strike": 4250,
+      "callOI": 2,
+      "putOI": 0,
+      "callGex": 0,
+      "putGex": 0,
+      "netGex": 0
+    },
+    {
+      "strike": 4400,
+      "callOI": 59,
+      "putOI": 0,
+      "callGex": 0,
+      "putGex": 0,
+      "netGex": 0
+    },
+    {
+      "strike": 4500,
+      "callOI": 29,
+      "putOI": 0,
+      "callGex": 0,
+      "putGex": 0,
+      "netGex": 0
+    }
+  ]
+}
