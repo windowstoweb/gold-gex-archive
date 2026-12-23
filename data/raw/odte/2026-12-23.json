@@ -1,8 +1,8 @@
 {
   "schema": "odte_levels/1",
   "wording": "0DTE levels, fixed before the US session from CME open interest",
-  "generated_at": "2026-12-23T13:27:29.686Z",
-  "publication_time_utc": "2026-12-23T13:27:29.686Z",
+  "generated_at": "2026-12-23T16:30:37.311Z",
+  "publication_time_utc": "2026-12-23T16:30:37.311Z",
   "mode": "live",
   "for_trade_date": "2026-12-23",
   "oi_trade_date": "2026-12-22",
@@ -32,7 +32,7 @@
       "underlying_contract": "GCG27",
       "call_oi": 2835,
       "put_oi": 3212,
-      "oi_update_time": "2026-12-23T13:27:26.096Z"
+      "oi_update_time": "2026-12-23T16:15:55.622Z"
     }
   ],
   "iv_used": 0.254018,
@@ -43,8 +43,8 @@
   "iv_straddle": 38.3,
   "iv_method": "Black-76 ATM straddle, r = 0, T = 1/365 (0DTE engine clock)",
   "oi_report_type": "P",
-  "oi_update_time": "2026-12-23T13:27:26.096Z",
-  "oi_source": "Open interest and settlements, read 2026-12-23T13:27:26.096Z, gold option series expiring on for_trade_date",
+  "oi_update_time": "2026-12-23T16:15:55.622Z",
+  "oi_source": "Open interest and settlements, read 2026-12-23T16:15:55.622Z, gold option series expiring on for_trade_date",
   "underlying_contract": "GCG27",
   "underlying_settle": 3607.3,
   "underlying_source": "Open interest and settlements (series page; futures settle confirmed by put/call parity on every strike)",
@@ -98,9 +98,9 @@
   "traded_check": {
     "covered": true,
     "from": "2026-12-22T23:00:00.000Z",
-    "to": "2026-12-23T13:30:00.000Z",
+    "to": "2026-12-23T16:30:00.000Z",
     "high": 3628.6,
-    "low": 3596.9,
+    "low": 3581.6,
     "source": "gamma/data/futures_candles_15m.json"
   },
   "strikes": [

@@ -1,8 +1,8 @@
 {
   "session_date": "2026-12-23",
-  "archived_at_utc": "2026-12-23T14:42:39Z",
-  "main_generated_at": "2026-12-23T13:27:28.107Z",
-  "main_oi_update_time": "2026-12-23T13:27:26.096Z",
+  "archived_at_utc": "2026-12-23T20:29:13Z",
+  "main_generated_at": "2026-12-23T16:30:36.736Z",
+  "main_oi_update_time": "2026-12-23T16:15:55.622Z",
   "main_oi_report_type": "P",
   "contract": "OGG27",
   "underlying": "GCG27",
@@ -28,9 +28,9 @@
   "em_1d": 45.85,
   "em_macro": 271.23,
   "odte_status": "ok",
-  "odte_generated_at": "2026-12-23T13:27:29.686Z",
-  "odte_pub_utc": "2026-12-23T13:27:29.686Z",
-  "odte_oi_update_time": "2026-12-23T13:27:26.096Z",
+  "odte_generated_at": "2026-12-23T16:30:37.311Z",
+  "odte_pub_utc": "2026-12-23T16:30:37.311Z",
+  "odte_oi_update_time": "2026-12-23T16:15:55.622Z",
   "odte_oi_report_type": "P",
   "odte_for_date": "2026-12-23",
   "odte_contract": "G4WZ26",
@@ -50,6 +50,6 @@
   "odte_range_high": 3645.6,
   "odte_total_oi": 6047,
   "odte_traded_covered": true,
-  "odte_traded_low": 3596.9,
+  "odte_traded_low": 3581.6,
   "odte_traded_high": 3628.6
 }
