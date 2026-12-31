@@ -2,8 +2,8 @@ name: Archive Gold GEX Levels
 
 on:
   schedule:
-    - cron: "35 12 * * *"   # 12:35 UTC daily (17:35 PKT)
-    - cron: "0 13 * * *"    # 13:00 UTC daily (18:00 PKT)
+    - cron: "32 11 * * *"   # 06:32 AM New York (UTC-5 / EST) · 16:32 PKT
+    - cron: "50 11 * * *"   # 06:50 AM New York (UTC-5 / EST) · 16:50 PKT
   workflow_dispatch:
 
 permissions:
